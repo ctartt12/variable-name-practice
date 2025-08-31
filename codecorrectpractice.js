@@ -30,4 +30,4 @@ let price = 20;
 let store = customer + " bought " + items + " items for $" + price + ".";
 
 console.log(store);
- 
+ //practice
